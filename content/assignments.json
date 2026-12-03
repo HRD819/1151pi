@@ -78,6 +78,12 @@
     {
       "id": "final-report",
       "title": "期末報告",
+      "guidance_links": [
+        {
+          "url": "https://forms.gle/wr7b522omuJut3YH8",
+          "label": "填寫期末報告小組互評表單"
+        }
+      ],
       "status": "open",
       "submission_formats": [
         "PowerPoint",
@@ -96,10 +102,5 @@
       "upload_label": "上傳期末報告 PPT 與 Word"
     }
   ],
-  "excluded_pending_confirmation": [
-    {
-      "title": "期末報告小組互評線上測驗",
-      "reason": "不在目前指定的四個作業項目中；需確認外校生是否要參與及使用何種替代方式。"
-    }
-  ]
+  "excluded_pending_confirmation": []
 }
